@@ -6,6 +6,13 @@ original ROM plus `tools/data/base.ips`) and `sh tools/build_text.sh <name> <ori
 only `translation/scene*.tsv` changed). The original game file is not part of the repository; the scripts take
 its path from the second argument or from the environment variable `ORIGINAL_ROM`.
 
+## Unreleased
+
+- Translate the four minigame entries and the Training entry in the unlockable menu.
+- Replace the untranslated suffix after each fighter's name in Tenkaichi Budokai with "Fighter".
+- Translate the art gallery and sound test labels, including the return entries.
+- Correct the conditional map offsets so Tsuno village, Frieza raid, and Moori village display in full.
+
 ## v16 (2026-09-19), released as v0.4 (the v0.4 tag and patch were updated in place)
 
 - Opening narration: coherent first sentences, and faster scroll. The 3-byte header of resource 18 is
